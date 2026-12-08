@@ -274,13 +274,13 @@
         <div class="hidden md:flex items-center justify-center relative w-1/2 h-full py-8">
           <div class="relative flex items-center justify-center gap-3 w-full max-w-lg">
             
-            <!-- Real iPhone 13 Pro -->
+            <!-- Showcase phone (decorative) -->
             <div class="w-32 h-64 rounded-2xl overflow-hidden shadow-2xl border border-zinc-700/60 transform -rotate-6 transition-transform hover:rotate-0 duration-300 group bg-zinc-900">
               <img 
                 src="https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=500&q=80&crop=entropy" 
-                alt="Apple iPhone Pre-owned" 
+                alt="" 
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.src='https://placehold.co/400x600/1e293b/ffffff?text=iPhone+13'"
+                onerror="this.src='https://placehold.co/400x600/1e293b/ffffff?text=JB+Gadgets'"
               />
               <div class="absolute bottom-2 left-2 right-2 bg-black/80 backdrop-blur-sm text-[9px] text-center text-zinc-200 py-1 rounded">
                 13 Pro Max • K712/wk
@@ -291,9 +291,9 @@
             <div class="w-44 h-72 rounded-2xl overflow-hidden shadow-2xl border-2 border-blue-500/80 z-10 transition-transform hover:scale-105 duration-300 group bg-zinc-900">
               <img 
                 src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=600&q=80&crop=entropy" 
-                alt="iPhone 16 Pro Max Flagship" 
+                alt="" 
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.src='https://placehold.co/500x700/0f172a/ffffff?text=iPhone+16+PM'"
+                onerror="this.src='https://placehold.co/500x700/0f172a/ffffff?text=JB+Gadgets'"
               />
               <div class="absolute bottom-2.5 left-2.5 right-2.5 bg-black/90 backdrop-blur-sm text-[10px] font-bold text-center text-blue-400 py-1.5 rounded border border-blue-500/30">
                 16 Pro Max • K1,187/wk
@@ -304,9 +304,9 @@
             <div class="w-32 h-64 rounded-2xl overflow-hidden shadow-2xl border border-zinc-700/60 transform rotate-6 transition-transform hover:rotate-0 duration-300 group bg-zinc-900">
               <img 
                 src="https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=entropy" 
-                alt="iPhone 11 Pro" 
+                alt="" 
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.src='https://placehold.co/400x600/18181b/ffffff?text=iPhone+11+Pro'"
+                onerror="this.src='https://placehold.co/400x600/18181b/ffffff?text=JB+Gadgets'"
               />
               <div class="absolute bottom-2 left-2 right-2 bg-black/80 backdrop-blur-sm text-[9px] text-center text-zinc-200 py-1 rounded">
                 11 Pro Max • K343/wk
@@ -721,42 +721,42 @@
     // ------------------------------------------------------------------
     const phoneCatalog = [
       // ---- Pre-owned UK stock (21 models) ----
-      { id:  1, type: "preowned", name: "iPhone 11", storage: "128GB", cash:  4000, first:  2000, weekly:  250, img: "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=bottom" },
-      { id:  2, type: "preowned", name: "iPhone 11 Pro", storage: "256GB", cash:  5000, first:  2500, weekly:  312, img: "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=edges" },
-      { id:  3, type: "preowned", name: "iPhone 11 Pro Max", storage: "256GB", cash:  5500, first:  2750, weekly:  343, img: "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=left" },
-      { id:  4, type: "preowned", name: "iPhone 12", storage: "128GB", cash:  5500, first:  2200, weekly:  412, img: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id:  5, type: "preowned", name: "iPhone 12 Pro", storage: "128GB", cash:  6000, first:  2400, weekly:  450, img: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=80&crop=bottom" },
-      { id:  6, type: "preowned", name: "iPhone 12 Pro Max", storage: "256GB", cash:  7000, first:  2800, weekly:  525, img: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=80&crop=edges" },
-      { id:  7, type: "preowned", name: "iPhone 13", storage: "256GB", cash:  7000, first:  2800, weekly:  525, img: "https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=500&q=80&crop=left" },
-      { id:  8, type: "preowned", name: "iPhone 13 Pro", storage: "256GB", cash:  8500, first:  3400, weekly:  637, img: "https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=500&q=80&crop=right" },
-      { id:  9, type: "preowned", name: "iPhone 13 Pro Max", storage: "256GB", cash:  9500, first:  3800, weekly:  712, img: "https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=500&q=80&crop=entropy" },
-      { id: 10, type: "preowned", name: "iPhone 14", storage: "128GB", cash:  8500, first:  3400, weekly:  637, img: "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=500&q=80&crop=entropy" },
-      { id: 11, type: "preowned", name: "iPhone 14 Plus", storage: "128GB", cash:  9500, first:  3800, weekly:  712, img: "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=500&q=80&crop=left" },
-      { id: 12, type: "preowned", name: "iPhone 14 Pro", storage: "128GB", cash: 10500, first:  4200, weekly:  787, img: "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id: 13, type: "preowned", name: "iPhone 14 Pro Max", storage: "128GB", cash: 11500, first:  4600, weekly:  862, img: "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=500&q=80&crop=bottom" },
-      { id: 14, type: "preowned", name: "iPhone 15", storage: "128GB", cash: 11000, first:  4400, weekly:  825, img: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id: 15, type: "preowned", name: "iPhone 15 Plus", storage: "128GB", cash: 12000, first:  4800, weekly:  900, img: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=500&q=80&crop=bottom" },
-      { id: 16, type: "preowned", name: "iPhone 15 Pro", storage: "128GB", cash: 12500, first:  5000, weekly:  937, img: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=500&q=80&crop=edges" },
-      { id: 17, type: "preowned", name: "iPhone 15 Pro Max", storage: "256GB", cash: 14500, first:  5800, weekly: 1087, img: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=500&q=80&crop=edges" },
-      { id: 18, type: "preowned", name: "iPhone 16", storage: "128GB", cash: 14500, first:  5800, weekly: 1087, img: "https://images.unsplash.com/photo-1530319067432-f2a729c03db5?auto=format&fit=crop&w=500&q=80&crop=bottom" },
-      { id: 19, type: "preowned", name: "iPhone 16 Plus", storage: "128GB", cash: 15500, first:  7750, weekly:  968, img: "https://images.unsplash.com/photo-1530319067432-f2a729c03db5?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id: 20, type: "preowned", name: "iPhone 16 Pro", storage: "128GB", cash: 16500, first:  8250, weekly: 1031, img: "https://images.unsplash.com/photo-1530319067432-f2a729c03db5?auto=format&fit=crop&w=500&q=80&crop=edges" },
-      { id: 21, type: "preowned", name: "iPhone 16 Pro Max", storage: "256GB", cash: 19000, first:  9500, weekly: 1187, img: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=500&q=80&crop=entropy" },
+      { id:  1, type: "preowned", name: "iPhone 11", storage: "128GB", cash:  4000, first:  2000, weekly:  250 },
+      { id:  2, type: "preowned", name: "iPhone 11 Pro", storage: "256GB", cash:  5000, first:  2500, weekly:  312 },
+      { id:  3, type: "preowned", name: "iPhone 11 Pro Max", storage: "256GB", cash:  5500, first:  2750, weekly:  343 },
+      { id:  4, type: "preowned", name: "iPhone 12", storage: "128GB", cash:  5500, first:  2200, weekly:  412 },
+      { id:  5, type: "preowned", name: "iPhone 12 Pro", storage: "128GB", cash:  6000, first:  2400, weekly:  450 },
+      { id:  6, type: "preowned", name: "iPhone 12 Pro Max", storage: "256GB", cash:  7000, first:  2800, weekly:  525 },
+      { id:  7, type: "preowned", name: "iPhone 13", storage: "256GB", cash:  7000, first:  2800, weekly:  525 },
+      { id:  8, type: "preowned", name: "iPhone 13 Pro", storage: "256GB", cash:  8500, first:  3400, weekly:  637 },
+      { id:  9, type: "preowned", name: "iPhone 13 Pro Max", storage: "256GB", cash:  9500, first:  3800, weekly:  712 },
+      { id: 10, type: "preowned", name: "iPhone 14", storage: "128GB", cash:  8500, first:  3400, weekly:  637 },
+      { id: 11, type: "preowned", name: "iPhone 14 Plus", storage: "128GB", cash:  9500, first:  3800, weekly:  712 },
+      { id: 12, type: "preowned", name: "iPhone 14 Pro", storage: "128GB", cash: 10500, first:  4200, weekly:  787 },
+      { id: 13, type: "preowned", name: "iPhone 14 Pro Max", storage: "128GB", cash: 11500, first:  4600, weekly:  862 },
+      { id: 14, type: "preowned", name: "iPhone 15", storage: "128GB", cash: 11000, first:  4400, weekly:  825 },
+      { id: 15, type: "preowned", name: "iPhone 15 Plus", storage: "128GB", cash: 12000, first:  4800, weekly:  900 },
+      { id: 16, type: "preowned", name: "iPhone 15 Pro", storage: "128GB", cash: 12500, first:  5000, weekly:  937 },
+      { id: 17, type: "preowned", name: "iPhone 15 Pro Max", storage: "256GB", cash: 14500, first:  5800, weekly: 1087 },
+      { id: 18, type: "preowned", name: "iPhone 16", storage: "128GB", cash: 14500, first:  5800, weekly: 1087 },
+      { id: 19, type: "preowned", name: "iPhone 16 Plus", storage: "128GB", cash: 15500, first:  7750, weekly:  968 },
+      { id: 20, type: "preowned", name: "iPhone 16 Pro", storage: "128GB", cash: 16500, first:  8250, weekly: 1031 },
+      { id: 21, type: "preowned", name: "iPhone 16 Pro Max", storage: "256GB", cash: 19000, first:  9500, weekly: 1187 },
 
       // ---- Brand new, sealed (13 models) ----
-      { id: 22, type: "brandnew", name: "iPhone 11", storage: "128GB", cash:  5200, first:  2600, weekly:  300, img: "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=entropy" },
-      { id: 23, type: "brandnew", name: "iPhone 11 Pro", storage: "256GB", cash:  6200, first:  3100, weekly:  387, img: "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id: 24, type: "brandnew", name: "iPhone 11 Pro Max", storage: "256GB", cash:  6700, first:  3350, weekly:  418, img: "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=500&q=80&crop=right" },
-      { id: 25, type: "brandnew", name: "iPhone 12", storage: "128GB", cash:  6500, first:  2600, weekly:  487, img: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=80&crop=left" },
-      { id: 26, type: "brandnew", name: "iPhone 12 Pro", storage: "128GB", cash:  7200, first:  2880, weekly:  540, img: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=80&crop=right" },
-      { id: 27, type: "brandnew", name: "iPhone 12 Pro Max", storage: "256GB", cash:  8800, first:  3520, weekly:  660, img: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=80&crop=entropy" },
-      { id: 28, type: "brandnew", name: "iPhone 13", storage: "256GB", cash:  8500, first:  3400, weekly:  637, img: "https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id: 29, type: "brandnew", name: "iPhone 13 Pro Max", storage: "256GB", cash: 12000, first:  6000, weekly:  750, img: "https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=500&q=80&crop=bottom" },
-      { id: 30, type: "brandnew", name: "iPhone 15 Pro", storage: "256GB", cash: 14000, first:  7000, weekly:  875, img: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=500&q=80&crop=right" },
-      { id: 31, type: "brandnew", name: "iPhone 15 Plus", storage: "256GB", cash: 13000, first:  6500, weekly:  812, img: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=500&q=80&crop=left" },
-      { id: 32, type: "brandnew", name: "iPhone 15 Pro Max (OCC)", storage: "256GB", cash: 16500, first:  8250, weekly: 1031, img: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=500&q=80&crop=top" },
-      { id: 33, type: "brandnew", name: "iPhone 17 Pro (Active)", storage: "256GB", cash: 26000, first: 16900, weekly: 1137, img: "https://images.unsplash.com/photo-1530319067432-f2a729c03db5?auto=format&fit=crop&w=500&q=80&crop=left" },
-      { id: 34, type: "brandnew", name: "iPhone 17 Pro Max (Active)", storage: "256GB", cash: 29000, first: 18850, weekly: 1268, img: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=500&q=80&crop=left" },
+      { id: 22, type: "brandnew", name: "iPhone 11", storage: "128GB", cash:  5200, first:  2600, weekly:  300 },
+      { id: 23, type: "brandnew", name: "iPhone 11 Pro", storage: "256GB", cash:  6200, first:  3100, weekly:  387 },
+      { id: 24, type: "brandnew", name: "iPhone 11 Pro Max", storage: "256GB", cash:  6700, first:  3350, weekly:  418 },
+      { id: 25, type: "brandnew", name: "iPhone 12", storage: "128GB", cash:  6500, first:  2600, weekly:  487 },
+      { id: 26, type: "brandnew", name: "iPhone 12 Pro", storage: "128GB", cash:  7200, first:  2880, weekly:  540 },
+      { id: 27, type: "brandnew", name: "iPhone 12 Pro Max", storage: "256GB", cash:  8800, first:  3520, weekly:  660 },
+      { id: 28, type: "brandnew", name: "iPhone 13", storage: "256GB", cash:  8500, first:  3400, weekly:  637 },
+      { id: 29, type: "brandnew", name: "iPhone 13 Pro Max", storage: "256GB", cash: 12000, first:  6000, weekly:  750 },
+      { id: 30, type: "brandnew", name: "iPhone 15 Pro", storage: "256GB", cash: 14000, first:  7000, weekly:  875 },
+      { id: 31, type: "brandnew", name: "iPhone 15 Plus", storage: "256GB", cash: 13000, first:  6500, weekly:  812 },
+      { id: 32, type: "brandnew", name: "iPhone 15 Pro Max (OCC)", storage: "256GB", cash: 16500, first:  8250, weekly: 1031 },
+      { id: 33, type: "brandnew", name: "iPhone 17 Pro (Active)", storage: "256GB", cash: 26000, first: 16900, weekly: 1137 },
+      { id: 34, type: "brandnew", name: "iPhone 17 Pro Max (Active)", storage: "256GB", cash: 29000, first: 18850, weekly: 1268 },
     ];
 
     const PREOWNED_COUNT = 21, BRANDNEW_COUNT = 13, TOTAL_MODELS = 34;
@@ -770,6 +770,49 @@
     }
 
     // Render Product Catalog Cards
+    // -----------------------------------------------------------------
+    // Product pictures
+    // -----------------------------------------------------------------
+    // One picture per MODEL, shared by that model's brand-new card and
+    // its pre-owned card. The 34 listings are only 24 distinct models,
+    // so 24 pictures cover the whole catalogue.
+    //
+    // To add one: put the file in photos/ and name it below. Nothing
+    // else needs changing - both cards pick it up, and so does the cart.
+    //
+    // A model with no picture yet shows a plain panel saying so. That is
+    // deliberate: an empty frame is better than a photo of a different
+    // phone, which is what this replaced.
+    const MODEL_PHOTOS = {
+      // "iPhone 13 Pro Max": "photos/iphone-13-pro-max.jpg",
+    };
+
+    function photoFor(name) {
+      return MODEL_PHOTOS[name] || null;
+    }
+
+    // The picture frame for a card, with or without a picture in it.
+    function photoFrame(p) {
+      const src = photoFor(p.name);
+      if (!src) {
+        return `<div class="flex flex-col items-center justify-center gap-1.5 text-zinc-400">
+                  <i class="fa-solid fa-mobile-screen-button text-2xl"></i>
+                  <span class="text-[10px] font-medium tracking-wide">PHOTO COMING</span>
+                </div>`;
+      }
+      return `<img src="${src}" alt="${p.name} ${p.storage}"
+                   class="w-full h-full object-contain hover:scale-105 transition-transform duration-300" />`;
+    }
+
+    // Said plainly on a used phone, because the picture shows the model
+    // and not the handset the customer will be handed.
+    function photoNote(p) {
+      if (p.type !== 'preowned' || !photoFor(p.name)) return '';
+      return `<p class="text-[9px] text-zinc-400 leading-tight mt-1 mb-1 px-1">
+                Picture shows the model. Condition of the actual handset is confirmed in store.
+              </p>`;
+    }
+
     function renderCatalog(items) {
       const grid = document.getElementById('catalogGrid');
       if (!grid) return;
@@ -796,14 +839,10 @@
             </span>
 
             <div class="flex flex-col items-center text-center pt-5">
-              <div class="w-full h-44 bg-zinc-50 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
-                <img 
-                  src="${p.img}" 
-                  alt="${p.name}" 
-                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                  onerror="this.src='https://placehold.co/400x400/f8fafc/0f172a?text=${encodeURIComponent(p.name)}'"
-                />
+              <div class="w-full h-44 bg-zinc-50 rounded-lg flex items-center justify-center mb-2 overflow-hidden">
+                ${photoFrame(p)}
               </div>
+              ${photoNote(p)}
 
               <div class="text-[11px] text-zinc-500 font-medium">${p.storage} Storage</div>
               <h4 class="font-bold text-sm text-zinc-900 hover:text-blue-600 cursor-pointer">
@@ -832,7 +871,7 @@
 
             <!-- Actions -->
             <div class="pt-3 mt-3 border-t border-zinc-100 flex items-center gap-1.5">
-              <button onclick="addModelToCart('${p.name} (${typeLabel})', '${p.storage}', ${p.cash}, ${p.first}, ${p.weekly}, '${p.img}')" class="flex-1 py-1.5 text-[11px] font-semibold bg-zinc-900 hover:bg-black text-white rounded transition-colors">
+              <button onclick="addModelToCart('${p.name} (${typeLabel})', '${p.storage}', ${p.cash}, ${p.first}, ${p.weekly}, '${photoFor(p.name) || ''}')" class="flex-1 py-1.5 text-[11px] font-semibold bg-zinc-900 hover:bg-black text-white rounded transition-colors">
                 Add to Cart
               </button>
               <a href="https://wa.me/260964485293?text=Hi%20JB%20Gadgets,%20I%20want%20to%20apply%20for%20the%20${encodeURIComponent(p.name)}%20${encodeURIComponent(p.storage)}%20plan%20(Cash:%20K${p.cash},%20First:%20K${p.first},%20Weekly:%20K${p.weekly})" target="_blank" class="p-1.5 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 rounded text-sm px-2.5" title="Apply on WhatsApp">
@@ -905,9 +944,7 @@
 
           <div class="flex flex-col items-center text-center pt-6">
             <div class="w-full h-56 bg-zinc-50 rounded-xl flex items-center justify-center mb-4 overflow-hidden">
-              <img src="${p.img.replace('w=500', 'w=600')}" alt="${p.name} ${p.storage}"
-                   class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                   onerror="this.src='https://placehold.co/400x400/f8fafc/0f172a?text=${encodeURIComponent(p.name)}'" />
+              ${photoFrame(p)}
             </div>
 
             <h3 class="font-bold text-base text-zinc-900">${p.name} (${p.storage})</h3>
@@ -930,7 +967,7 @@
           </div>
 
           <div class="pt-4 mt-3 border-t border-zinc-100 flex items-center gap-2">
-            <button onclick="addModelToCart('${p.name} (${kind})', '${p.storage}', ${p.cash}, ${p.first}, ${p.weekly}, '${p.img}')"
+            <button onclick="addModelToCart('${p.name} (${kind})', '${p.storage}', ${p.cash}, ${p.first}, ${p.weekly}, '${photoFor(p.name) || ''}')"
                     class="flex-1 py-2 text-xs font-semibold bg-zinc-900 hover:bg-black text-white rounded-lg transition-colors">
               ADD TO CART
             </button>
@@ -976,7 +1013,9 @@
         popup.innerHTML = results.slice(0, 6).map(p => `
           <div onclick="selectSearchResult(${p.id})" class="p-3 hover:bg-zinc-50 flex items-center justify-between cursor-pointer">
             <div class="flex items-center gap-3">
-              <img src="${p.img}" class="w-10 h-10 object-cover rounded" onerror="this.src='https://placehold.co/100x100?text=Phone'" />
+              ${photoFor(p.name)
+                ? `<img src="${photoFor(p.name)}" class="w-10 h-10 object-contain rounded bg-zinc-50" />`
+                : `<div class="w-10 h-10 rounded bg-zinc-50 flex items-center justify-center text-zinc-400"><i class="fa-solid fa-mobile-screen-button text-xs"></i></div>`}
               <div>
                 <div class="font-bold text-xs text-zinc-900">${p.name} <span class="font-normal text-zinc-500">(${p.storage})</span></div>
                 <div class="text-[10px] text-zinc-500">${p.type === 'brandnew' ? 'Brand New' : 'Pre-Owned UK'}</div>
@@ -1038,7 +1077,9 @@
         container.innerHTML = cart.map((item, idx) => `
           <div class="py-3 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <img src="${item.img}" class="w-12 h-12 object-cover rounded border border-zinc-200" onerror="this.src='https://placehold.co/100x100?text=Phone'" />
+              ${item.img
+                ? `<img src="${item.img}" class="w-12 h-12 object-contain rounded border border-zinc-200 bg-zinc-50" />`
+                : `<div class="w-12 h-12 rounded border border-zinc-200 bg-zinc-50 flex items-center justify-center text-zinc-400"><i class="fa-solid fa-mobile-screen-button"></i></div>`}
               <div>
                 <div class="font-bold text-xs text-zinc-900">${item.name}</div>
                 <div class="text-[10px] text-zinc-500">${item.storage} • Plan: K${fmtK(item.weekly)}/wk</div>
